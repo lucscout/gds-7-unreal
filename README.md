@@ -10,5 +10,3 @@ Open gdstd7.uproject in Unreal Engine 5.
 
 ## Credits
 - Tutorial and base assets by [Gorka Games](https://www.youtube.com/watch?v=e_SPuvO_l1w)
-
-Developed by [Lucas Coutinho](https://lucascoutinho.dev) ❤️.
